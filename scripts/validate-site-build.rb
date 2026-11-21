@@ -97,7 +97,7 @@ errors << "maintainer implementation roster is incomplete" unless (required_ids 
 status_slugs = {
   "Ready" => "ready",
   "Partial" => "partial",
-  "In progress" => "in-progress",
+  "In Progress" => "in-progress",
   "Onboarding" => "onboarding",
   "Not yet" => "not-yet"
 }.freeze

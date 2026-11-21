@@ -11,7 +11,7 @@
           url: https://api.alcf.anl.gov/
     - version: v2
       targets:
-        - status: In progress
+        - status: In Progress
           url: https://api.alcf.anl.gov/
   capabilities: []
   deployment_stage:
@@ -38,7 +38,7 @@
           url: https://amsc-open.s3m.olcf.ornl.gov/
     - version: v2
       targets:
-        - status: In progress
+        - status: In Progress
           url: https://amsc-open.s3m.olcf.ornl.gov/
   capabilities: []
   deployment_stage:
@@ -65,7 +65,7 @@
           url: https://api.iri.nersc.gov/
     - version: v2
       targets:
-        - status: In progress
+        - status: In Progress
           url: https://api.iri.nersc.gov/
   capabilities: []
   deployment_stage:
@@ -140,11 +140,11 @@
   api_versions:
     - version: v1
       targets:
-        - status: Onboarding
+        - status: Ready
           url: https://iri.slac.stanford.edu/
     - version: v2
       targets:
-        - status: Not yet
+        - status: In Progress
   capabilities: []
   deployment_stage:
   documentation_url:
@@ -166,11 +166,11 @@
   api_versions:
     - version: v1
       targets:
-        - status: In progress
+        - status: In Progress
           url: https://iri-dev.nrp-nautilus.io/
     - version: v2
       targets:
-        - status: In progress
+        - status: In Progress
           url: https://iri-dev.nrp-nautilus.io/
   capabilities: []
   deployment_stage:
@@ -192,7 +192,7 @@
   api_versions:
     - version: v1
       targets:
-        - status: In progress
+        - status: In Progress
     - version: v2
       targets:
         - status: Not yet
