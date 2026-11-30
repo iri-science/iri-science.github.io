@@ -6,7 +6,8 @@ require "uri"
 require "yaml"
 
 site = Pathname.new(ARGV.fetch(0, "_site")).expand_path
-pages = site.glob("**/*.html")
+# Google site-verification files are bare text, not pages.
+pages = site.glob("**/*.html").reject { |path| path.basename.to_s.start_with?("google") && path.read.start_with?("google-site-verification:") }
 abort "No rendered HTML pages found in #{site}" if pages.empty?
 errors = []
 checked_navigation_links = {}
