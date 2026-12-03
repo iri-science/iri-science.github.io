@@ -1,0 +1,41 @@
+IRI Facility API demonstration
+==============================
+
+Presented by Justas Balcas.
+This transcript follows the original narration.
+
+[00:00:00.540–00:00:05.700]
+Hi, my name is Justas Balcas, and I will give a quick introduction to the IRI Facility API.
+
+[00:00:05.820–00:00:26.340]
+The IRI API is designed to provide a uniform interface across multiple computing facilities. Facilities are tested periodically for API liveness and readiness. These automated tests validate the full workflow lifecycle, including real filesystem and compute operations, and generate reports across all participating facilities.
+
+[00:00:29.340–00:00:50.580]
+Each facility implements a uniform API, allowing tools and workflows to operate across facilities without needing to customize the workflow. Most facilities currently support endpoints for discovery, status, incident reporting, user accounts and project information, compute-job submission, and asynchronous filesystem operations.
+
+[00:00:51.240–00:01:19.380]
+This standardized interface enables portable workflows across heterogeneous infrastructure. To make it easy for users to get started with IRI, the project provides example Jupyter notebooks. They cover authentication using facility-specific methods, filesystem operations, compute-job submission, and applications ranging from Hello World to a small GPT-style language model. Results are received through the IRI API.
+
+[00:01:20.520–00:01:33.420]
+In this demo, we run a simple IRI Hello World compute job. Before executing the workflow, we present the IRI API token and define helper functions that simplify interactions with the API.
+
+[00:01:36.660–00:01:47.820]
+The API lets users discover available projects, capabilities, and allocations. From this information, a user can identify the resources associated with their allocations.
+
+[00:01:48.420–00:01:59.340]
+In the following example, the notebook queries the API to retrieve available resources, then selects specific resources for job submission and filesystem API calls.
+
+[00:02:01.440–00:02:16.020]
+A job submission can include log-file locations and an executable script, and can specify required resources such as CPU, GPU, memory, a container image, and scheduler attributes such as job duration.
+
+[00:02:16.800–00:02:22.080]
+Submitting a job to the facility returns a job ID, so the user can track the job's status.
+
+[00:02:23.700–00:02:34.200]
+Once the job is submitted, the user can periodically query its status. This gives workflows a simple way to track progress without interacting with facility schedulers directly.
+
+[00:02:35.340–00:02:48.120]
+After the job completes, the filesystem API lets users list produced files and retrieve outputs. At any time, a user can browse directories, download logs, or retrieve results from completed or running jobs.
+
+[00:02:49.020–00:02:58.500]
+This short demo shows how the IRI Facility API provides a unified way to discover resources, submit jobs, monitor execution, and retrieve results across multiple facilities.
