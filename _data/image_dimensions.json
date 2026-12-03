@@ -23,6 +23,8 @@
   "/images/lbnl-logo.png": {"width": 368, "height": 80},
   "/images/news/sc24_aps.jpg": {"width": 3024, "height": 4032},
   "/images/news/sc24_diiid.jpg": {"width": 1159, "height": 1604},
+  "/images/news/iri-facility-api-demo-poster.webp": {"width": 1280, "height": 720},
+  "/images/news/iri-toolkit-airflow-demo-poster.webp": {"width": 1280, "height": 720},
   "/images/news/sc26-esnet-ssrl-demo.webp": {"width": 1600, "height": 900},
   "/images/news/sc26-ssrl-dashboard-poster.webp": {"width": 1600, "height": 901},
   "/images/news/sc26-ssrl-portable-container.webp": {"width": 1600, "height": 901},
