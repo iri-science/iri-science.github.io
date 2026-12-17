@@ -39,7 +39,6 @@ Applying the plan submits the job through the selected facility's IRI API, and t
         aria-label="Demonstration of an IRI training job run from a Jupyter notebook and Apache Airflow"
         aria-describedby="iri-toolkit-airflow-video-caption">
         <source src="{{ '/videos/news/iri-toolkit-airflow-demo.mp4' | relative_url }}" type="video/mp4">
-        <track kind="captions" src="{{ '/videos/news/iri-toolkit-airflow-demo.vtt' | relative_url }}" srclang="en" label="English" default>
         <p>Your browser does not support embedded video. <a href="{{ '/videos/news/iri-toolkit-airflow-demo.mp4' | relative_url }}">Download the MP4 video.</a></p>
     </video>
     <figcaption id="iri-toolkit-airflow-video-caption">◊
