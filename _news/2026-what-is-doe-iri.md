@@ -57,7 +57,7 @@ The video runs a "Hello, World" job through the IRI Facility API. IRI performs a
     </video>
     <figcaption id="iri-facility-api-demo-caption">
         Justas Balcas uses a notebook to discover an authorized resource, submit a small job, monitor it, and retrieve its output through the IRI Facility API.
-        <span><a href="{{ '/videos/news/iri-facility-api-demo.mp4' | relative_url }}">Download the video</a> or <a href="{{ '/videos/news/iri-facility-api-demo-transcript.txt' | relative_url }}">read the transcript</a>.</span>
+        <span><a href="{{ '/videos/news/iri-facility-api-demo.mp4' | relative_url }}">Download the video</a>.</span>
     </figcaption>
 </figure>
 
